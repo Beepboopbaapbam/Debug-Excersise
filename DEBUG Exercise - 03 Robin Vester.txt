@@ -1,0 +1,50 @@
+// This pseudocode is intended to display
+// employee net pay values. All employees have a standard
+// $45 deduction from their checks.
+// If an employee does not earn enough to cover the deduction
+// an error message is displayed.
+// This example is modularized.
+start
+   Declarations
+      stringname
+      stringeofName = ZZZZ
+     
+ housekeeping()  
+ while stringname <> stringeoName
+	mainLoop()
+ endwhile
+
+ if stringname = stringeoName	
+	finish()
+ endif
+stop
+
+ housekeeping()
+	stringname = input("Enter first name to proceed or ", +stringeofName , " to quit ")
+ return
+
+ mainLoop()
+   Declarations
+      numhours
+      numrate
+      numdeduction = 45
+      numnet
+      numgross
+   numhours= input("Enter hours worked for ",+stringname 
+   numrate= input("Enter hourly rate for ", +stringname
+   numgross = numhours * numrate
+   numnet = numgross - numdeduction
+   
+   if numnet > -1 then
+      output "Net pay for ", +stringname, " is ", +numnet
+   else
+      output "Deductions not covered. You didn't make any net."
+   endif
+   stringname= input"Enter next name to proceed or ", +stringeofName , " to quit "
+  return
+
+  finish()
+   output "End of job"
+  return
+
+

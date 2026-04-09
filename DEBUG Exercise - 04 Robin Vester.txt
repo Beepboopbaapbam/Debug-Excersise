@@ -1,0 +1,33 @@
+// This pseudocode segment is intended to compute and display
+// the cost of home ownership for any number of users
+// The program ends when a user enters 0 for the mortgage payment
+start
+   Declarations
+      nummortgagePayment
+      numutilities
+      numtaxes
+      numupkeep
+      numtotal
+   
+startup()
+   while mortgagePayment <> 0
+      MainLoop()
+   endwhile
+finishUp()
+stop
+
+startUp()
+   nummortgagePayment = input("Enter your mortgage payment to proceed or 0 to quit")
+return
+
+mainLoop()
+   numutulities = input("Enter utilities")
+   numtaxes= input("Enter taxes")
+   numupkeep= input("Enter amount for upkeep")
+   numtotal = nummortgagePayment + numutilities + numtaxes + numupkeep
+   output "Total is ", +numtotal
+return
+
+finishUp()
+   output "End of program"
+return
